@@ -1,7 +1,12 @@
 # LÍA, asesora inteligente de joyas
 
-Presentación del prototipo de agente para EL MUNDO DE WEYA. Proyecto final de la Maestría en Inteligencia Artificial para la Gestión, UNMSM.
+Presentación del prototipo de agente para EL MUNDO DE WEYA. Wendy Rocca Guadamur
 
-Abre `index.html` en el navegador. Usa las flechas para avanzar, `N` para las notas y `F` para pantalla completa.
+Proyecto final: Agentes Inteligentes para la Gestión, UNMSM.
+
+Docente: Amador Rivera
+
+
+Abre `index.html` en el navegador. Usa las flechas para avanzar y `F` para pantalla completa.
 
 El catálogo, los precios y las existencias son ficticios.
